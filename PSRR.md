@@ -7,3 +7,6 @@ We use PSRR in ARCUIA when picking out LDO regulators. We aim for a higher PSRR 
 
 ### Learn More
 [Phil's Lab Youtube Video](https://www.youtube.com/watch?v=6Po74q4gMBU)
+
+### Related Topics
+* Reducing HF Noise in Buck Converters can be found on the [DC-DC-Converter-Page](DC-DC-Converter)
