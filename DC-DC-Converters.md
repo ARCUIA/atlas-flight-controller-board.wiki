@@ -8,3 +8,4 @@ We utilize a Buck Converter to step-down the 2S LiPo battery voltage (7.4V Nomin
 ### Learn More
 * [Good Technical Overview](https://www.monolithicpower.com/en/learning/mpscholar/power-electronics/dc-dc-converters/introduction-to-dc-dc-converters)
 * [Youtube Video on Common Buck Converters](https://www.youtube.com/watch?v=PgTR7226sHU)
+* [Reducing HF Noise in Buck Converters](https://www.monolithicpower.com/learning/resources/output-voltage-ripple-measurement-and-reduction-for-dc-dc-voltage-regulators?srsltid=AfmBOor-tmQ5SPHu-Yskn-c5fEUQpuyFPLDRF_WjolAhcLANOCRSb9r6)
