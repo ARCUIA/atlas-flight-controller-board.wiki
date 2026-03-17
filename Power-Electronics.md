@@ -4,5 +4,5 @@ As per MPS, the field of Power Electronics is defined as:
 
 ### Table of Contents
 * [DC-DC Converters](DC-DC-Converters)
-* Linear Drop-out Regulators
-* PSRR
+* [Linear Dropout Regulators](Linear-Dropout-Regulators)
+* [PSRR](PSRR)
