@@ -28,6 +28,8 @@ This is annoying, no way around it. Heres how I do it, feel free to edit this if
 
 Super Easy, right? 
 
+Learn More about this topic: [here](https://forum.kicad.info/t/kicad-7-8-9-beginners-guide-to-personal-symbol-and-footprint-libraries/38738)
+
 
 
 ### Useful Resources
