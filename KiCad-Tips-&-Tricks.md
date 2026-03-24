@@ -22,7 +22,7 @@ This is annoying, no way around it. Heres how I do it, feel free to edit this if
 13. Keep Symbol Editor open, open Footprint editor and navigate to your custom footprint directory that you just made in step 2. Highlight it.
 14. Repeat the steps to import from the downloaded folder. You are looking for a **_.kicad_mod_** file this time. import and save.
 16. (if you have 3d model) Open your new footprint and go to 3d model tab, click the folder icon, navigate to 3d model folder, select .step file. adjust the model as needed to fit the footprint. click ok and save the footprint editor.
-17. Go back to Symbol Editor, click on the symbol, press 'E' (Hotkey for Properties menu). Click Footprint and and the little icon "||\" on the right and link it to **the footprint you imported NOT the footprint you downloaded** (if you do that, when you delete the download you lose the symbol and library)
+17. Go back to Symbol Editor, click on the symbol, press 'E' (Hotkey for Properties menu). Click Footprint and and the little icon "||/" on the right and link it to **the footprint you imported NOT the footprint you downloaded** (if you do that, when you delete the download you lose the symbol and library)
 18. Save and close.
 19. You can delete the downloaded folder now to save up on clutter and space.
 
