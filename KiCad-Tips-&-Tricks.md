@@ -11,7 +11,8 @@ This is annoying, no way around it. Heres how I do it, feel free to edit this if
 2. Create subfolders for: symbols, footprints, 3d-models
 3. Download the Schematic + Footprint + 3D Model from Snapmagic/Ultralibrarian (Sometimes one has it and the other doesn't, google part number and "ECAD" after it to find what you need)
 4. Extract/Unzip (Windows Only)
-5. If you have a 3d model, drag the .step file into the directory you made in step 2.
+5. Place .kicad_sym and .kicad_mod into the directories you made in step 2
+   5.1. If you have a 3d model, drag the .step file into the directory you made in step 2.
 6. Open Symbol Editor
 7. Navigate: File -> New Library -> Global
 8. Name your library (This can be a single part library or a collection, say of capacitors that are not on KiCad)
